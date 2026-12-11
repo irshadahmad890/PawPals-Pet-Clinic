@@ -66,7 +66,7 @@ Open http://127.0.0.1:8000/admin/
 ## Screenshots
 ### Django Admin Dashboard
 
-<p align="center"><img src="assets/admin.png" alt="PawPals Django Admin Dashboard" width="750"></p>
+<p align="center"><img src="asset/admin.png" alt="PawPals Django Admin Dashboard" width="750"></p>
 
 ### Database Management
 
@@ -77,9 +77,9 @@ Open http://127.0.0.1:8000/admin/
     <td align="center"><strong>Appointments</strong></td>
   </tr>
   <tr>
-    <td><img src="assets/owners.png" alt="Owners list" width="250"></td>
-    <td><img src="assets/pets.png" alt="Pets list" width="250"></td>
-    <td><img src="assets/appointments.png" alt="Appointments list" width="250"></td>
+    <td><img src="asset/owner.png" alt="Owners list" width="250"></td>
+    <td><img src="asset/pets.png" alt="Pets list" width="250"></td>
+    <td><img src="asset/appointments.png" alt="Appointments list" width="250"></td>
   </tr>
 </table>
 
