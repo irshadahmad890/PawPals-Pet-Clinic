@@ -44,7 +44,6 @@ python manage.py runserver
 
 Open http://127.0.0.1:8000/admin/
 
-Tommorrow Implement the models and test these
 ## Database Models
 
 ### Owner
@@ -63,8 +62,24 @@ Tommorrow Implement the models and test these
 - pet (ForeignKey)
 - reason
 
-## Screenshot
-** Setup the Project and check Runnig state**
 
-![PawPals Django Admin](asset/run.png)
+## Screenshots
+### Django Admin Dashboard
+
+<p align="center"><img src="assets/admin.png" alt="PawPals Django Admin Dashboard" width="750"></p>
+
+### Database Management
+
+<table>
+  <tr>
+    <td align="center"><strong>Owners</strong></td>
+    <td align="center"><strong>Pets</strong></td>
+    <td align="center"><strong>Appointments</strong></td>
+  </tr>
+  <tr>
+    <td><img src="assets/owners.png" alt="Owners list" width="250"></td>
+    <td><img src="assets/pets.png" alt="Pets list" width="250"></td>
+    <td><img src="assets/appointments.png" alt="Appointments list" width="250"></td>
+  </tr>
+</table>
 
