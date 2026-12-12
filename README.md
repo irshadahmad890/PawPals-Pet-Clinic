@@ -9,6 +9,7 @@ internship.
 
 - Python
 - Django
+- Django REST Framework
 - SQLite
 - python-decouple
 
@@ -82,4 +83,17 @@ Open http://127.0.0.1:8000/admin/
     <td><img src="asset/appointments.png" alt="Appointments list" width="250"></td>
   </tr>
 </table>
+
+## Define the REST APIs for Owners, Pets & Appointments
+
+Install the Django REST Framework and serialize the data
+Create the Views and define APIs
+
+![All Owners](asset/Owners.png)
+
+![Owner Registration](asset/Post.png)
+
+**Implement the token Authentication, filter and permission tommorow....**
+
+
 
