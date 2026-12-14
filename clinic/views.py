@@ -1,27 +1,31 @@
-from rest_framework import generics
-from .models import Owner, Pet, Appointment
-from .serializers import OwnerSerializer, PetSerializer, AppointmentSerializer
+from rest_framework import viewsets
+from rest_framework.permissions import IsAuthenticated
+from rest_framework.response import Response
+from rest_framework.views import APIView
+from .models import Appointment, Owner, Pet
+from .serializers import AppointmentSerializer, OwnerSerializer, PetSerializer
 
-class OwnerListCreateView(generics.ListCreateAPIView):
+class OwnerViewSet(viewsets.ModelViewSet):
     queryset = Owner.objects.all()
     serializer_class = OwnerSerializer
 
-class OwnerDetailView(generics.RetrieveUpdateDestroyAPIView):
-    queryset = Owner.objects.all()
-    serializer_class = OwnerSerializer
-
-class PetListCreateView(generics.ListCreateAPIView):
+class PetViewSet(viewsets.ModelViewSet):
     queryset = Pet.objects.all()
     serializer_class = PetSerializer
 
-class PetDetailView(generics.RetrieveUpdateDestroyAPIView):
-    queryset = Pet.objects.all()
-    serializer_class = PetSerializer
-
-class AppointmentListCreateView(generics.ListCreateAPIView):
+class AppointmentViewSet(viewsets.ModelViewSet):
     queryset = Appointment.objects.all()
     serializer_class = AppointmentSerializer
 
-class AppointmentDetailView(generics.RetrieveUpdateDestroyAPIView):
-    queryset = Appointment.objects.all()
-    serializer_class = AppointmentSerializer
+class ProfileView(APIView):
+    """Shows who the token belongs to. Needs a valid token."""
+
+    permission_classes = [IsAuthenticated]
+
+    def get(self, request):
+        return Response({
+            "id": request.user.id,
+            "username": request.user.username,
+            "email": request.user.email,
+            "is_staff": request.user.is_staff,
+        })
