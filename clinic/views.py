@@ -4,6 +4,7 @@ from rest_framework.response import Response
 from rest_framework.views import APIView
 from .models import Appointment, Owner, Pet
 from .serializers import AppointmentSerializer, OwnerSerializer, PetSerializer
+from .filters import AppointmentFilter
 
 class OwnerViewSet(viewsets.ModelViewSet):
     queryset = Owner.objects.all()
@@ -16,6 +17,7 @@ class PetViewSet(viewsets.ModelViewSet):
 class AppointmentViewSet(viewsets.ModelViewSet):
     queryset = Appointment.objects.all()
     serializer_class = AppointmentSerializer
+    filterset_class = AppointmentFilter
 
 class ProfileView(APIView):
     """Shows who the token belongs to. Needs a valid token."""
